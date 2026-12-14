@@ -1,0 +1,3 @@
+MisHoras personal: de aquí se descarga y se actualiza sola la versión personal de MisHoras.
+Solo funciona con la cuenta de Claude de su dueño; sin ella no muestra datos.
+El código está en un repositorio privado.

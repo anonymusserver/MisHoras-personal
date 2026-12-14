@@ -1,0 +1,4 @@
+• Todo se sincroniza con tu cuenta: lo que apuntas en el móvil sale en la web y al revés.
+• Sin internet sigue funcionando: lo que apuntes se sube solo al volver la conexión.
+• Se guarda todo automáticamente y no se borra nada al actualizar.
+• Te avisa de cada actualización al abrir la app o al volver a ella.

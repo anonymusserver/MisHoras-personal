@@ -1,0 +1,25 @@
+name: Publicar actualización
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Leer número de versión
+        id: v
+        run: echo "n=$(tr -dc 0-9 < VERSION)" >> "$GITHUB_OUTPUT"
+      - name: Publicar la APK para que la app se actualice sola
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.n }}
+          name: MisHoras personal 1.${{ steps.v.outputs.n }}
+          body_path: NOVEDADES.txt
+          files: MisHoras-personal.apk
